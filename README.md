@@ -32,7 +32,7 @@
       <p align="center">
         <img src="https://github-stats-extended.vercel.app/api?username=waxsd100&count_private=true&show_icons=true&theme=radical" height="185" alt="waxsd100 github stats" />
         &nbsp;&nbsp;&nbsp;
-        <img src="https://mc-heads.net/body/fc49a2ac-746a-4191-b444-98143a2d5469/120/right" height="185" alt="Minecraft" title="waxsd100" />
+        <img src="https://mc-heads.net/body/fc49a2ac-746a-4191-b444-98143a2d5469/180/right" height="185" alt="Minecraft" title="waxsd100" />
       </p>
       <h3 align="center">
         <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/479.gif" height="34" alt="Rotom" />
@@ -58,6 +58,13 @@
       </h3>
       <p align="center">
         <a href="https://x.com/wakokara"><img src="./assets/x-profile-card.svg" width="660" alt="X Profile (@wakokara)" /></a>
+      </p>
+      <h3 align="center">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/151.gif" height="34" alt="Mew" />
+        MAGIC NUMBER
+      </h3>
+      <p align="center">
+        <img src="https://count.getloli.com/get/@waxsd100?theme=gelbooru" height="100" alt="Visited By" />
       </p>
       <details>
         <summary align="center"><b>👾 Detailed Metrics（クリックで展開）</b></summary>
